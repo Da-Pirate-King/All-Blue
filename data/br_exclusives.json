@@ -1,0 +1,1030 @@
+{
+  "version": 1,
+  "shopAppearanceThreshold": 3,
+  "earlySeasonCutoff": 5,
+  "exclusiveTags": [
+    "Cosmetics.Source.BundleExclusive",
+    "Cosmetics.Source.Founder",
+    "Cosmetics.Source.Huawei",
+    "Cosmetics.Source.Nvidia",
+    "Cosmetics.Source.PsPlus",
+    "Cosmetics.Source.Samsung",
+    "Cosmetics.Source.Tournament",
+    "Cosmetics.Source.TwitchPrime",
+    "Cosmetics.Source.Xbox"
+  ],
+  "cosmetics": {
+    "cid_001_athena_commando_f_default": {
+      "name": "Recruit",
+      "tier": "legacy",
+      "reason": "Default S1"
+    },
+    "cid_002_athena_commando_f": {
+      "name": "Ramirez",
+      "tier": "legacy",
+      "reason": "S1 Battle Pass"
+    },
+    "cid_003_athena_commando_f_default": {
+      "name": "Jonesy",
+      "tier": "legacy",
+      "reason": "Default S1"
+    },
+    "bid_001_athena": {
+      "name": "Clucker",
+      "tier": "exclusive",
+      "reason": "S1 BP Tier 5 (unobtainable)"
+    },
+    "pickaxe_lock_athena": {
+      "name": "AC/DC",
+      "tier": "exclusive",
+      "reason": "S1 BP (unobtainable)"
+    },
+    "glider_raven": {
+      "name": "Feathered Flyer",
+      "tier": "exclusive",
+      "reason": "S1 BP (unobtainable)"
+    },
+    "cid_030_athena_commando_m_halloween": {
+      "name": "Ghoul Trooper",
+      "tier": "rare",
+      "reason": "S2 BP + few shop returns"
+    },
+    "cid_029_athena_commando_f_halloween": {
+      "name": "Skull Trooper",
+      "tier": "rare",
+      "reason": "S2 BP + few shop returns"
+    },
+    "pickaxe_skull": {
+      "name": "Skull Sickle",
+      "tier": "rare",
+      "reason": "S2 BP (unobtainable)"
+    },
+    "cid_028_athena_commando_f": {
+      "name": "Renegade Raider",
+      "tier": "exclusive",
+      "reason": "S1 Shop (level 20 req, never returned)"
+    },
+    "cid_017_athena_commando_m": {
+      "name": "Aerial Assault Trooper",
+      "tier": "exclusive",
+      "reason": "S1 Shop, never returned"
+    },
+    "cid_116_athena_commando_m_psplus": {
+      "name": "Blue Striker",
+      "tier": "exclusive",
+      "reason": "PS Plus exclusive"
+    },
+    "cid_117_athena_commando_f_psplus": {
+      "name": "Blue Team Leader",
+      "tier": "exclusive",
+      "reason": "PS Plus exclusive"
+    },
+    "bid_023_bluestriker": {
+      "name": "Blue Shift",
+      "tier": "exclusive",
+      "reason": "PS Plus exclusive"
+    },
+    "cid_152_athena_commando_m_neon": {
+      "name": "Honor Guard",
+      "tier": "exclusive",
+      "reason": "Huawei device exclusive"
+    },
+    "cid_162_athena_commando_f_carbide": {
+      "name": "Galaxy",
+      "tier": "exclusive",
+      "reason": "Samsung Galaxy exclusive"
+    },
+    "cid_313_athena_commando_m_kpopfashion": {
+      "name": "Ikonik",
+      "tier": "exclusive",
+      "reason": "Samsung Galaxy S10 exclusive"
+    },
+    "cid_480_athena_commando_f_ironmanevent": {
+      "name": "Eon",
+      "tier": "exclusive",
+      "reason": "Xbox One S bundle exclusive"
+    },
+    "cid_vip_athena_commando_m_galileogondola": {
+      "name": "The Reaper (OG)",
+      "tier": "exclusive",
+      "reason": "S3 BP max tier (unobtainable)"
+    },
+    "cid_084_athena_commando_m_primalhunter": {
+      "name": "Havoc",
+      "tier": "exclusive",
+      "reason": "Twitch Prime Pack 1"
+    },
+    "cid_085_athena_commando_f_primalhunter": {
+      "name": "Sub Commander",
+      "tier": "exclusive",
+      "reason": "Twitch Prime Pack 1"
+    },
+    "cid_119_athena_commando_m_twitchprime2": {
+      "name": "Trailblazer",
+      "tier": "exclusive",
+      "reason": "Twitch Prime Pack 2"
+    },
+    "cid_120_athena_commando_f_twitchprime2": {
+      "name": "Triage Trooper",
+      "tier": "exclusive",
+      "reason": "Twitch Prime Pack 2"
+    },
+    "cid_093_athena_commando_f_starter_fortnitefashion": {
+      "name": "Counterattack",
+      "tier": "exclusive",
+      "reason": "Deep Freeze Bundle"
+    },
+    "cid_087_athena_commando_m_starter_stylist": {
+      "name": "Frostbite",
+      "tier": "exclusive",
+      "reason": "Deep Freeze Bundle"
+    },
+    "cid_342_athena_commando_m_streetracermetallic": {
+      "name": "World Cup Glider",
+      "tier": "exclusive",
+      "reason": "2019 World Cup participant"
+    },
+    "glider_id_070_worldcup": {
+      "name": "Webshot",
+      "tier": "exclusive",
+      "reason": "World Cup 2019"
+    },
+    "bid_285_worldcup": {
+      "name": "Crib",
+      "tier": "exclusive",
+      "reason": "World Cup 2019"
+    },
+    "pickaxe_id_211_accountmerge": {
+      "name": "Minty Pickaxe",
+      "tier": "exclusive",
+      "reason": "GameStop Minty Legends Pack"
+    },
+    "cid_740_athena_commando_m_accountmerge": {
+      "name": "Guff",
+      "tier": "exclusive",
+      "reason": "Minty Legends Pack"
+    },
+    "cid_096_athena_commando_f_wintercamo": {
+      "name": "Whiteout",
+      "tier": "rare",
+      "reason": "< 3 shop appearances"
+    },
+    "cid_097_athena_commando_m_wintercamo": {
+      "name": "Blackout",
+      "tier": "rare",
+      "reason": "< 3 shop appearances"
+    },
+    "cid_098_athena_commando_m_bluesamurai": {
+      "name": "Hime",
+      "tier": "rare",
+      "reason": "< 3 shop appearances"
+    },
+    "cid_099_athena_commando_f_bluesamurai": {
+      "name": "Hime",
+      "tier": "rare",
+      "reason": "< 3 shop appearances"
+    },
+    "pickaxe_id_015_holidaypickaxe": {
+      "name": "Candy Axe",
+      "tier": "rare",
+      "reason": "Holiday 2017, rarely returns"
+    },
+    "cid_073_athena_commando_f_egypt": {
+      "name": "Nefertiti",
+      "tier": "rare",
+      "reason": "Very few shop appearances"
+    },
+    "cid_033_athena_commando_f_medieval": {
+      "name": "Valkyrie",
+      "tier": "legacy",
+      "reason": "C1 shop, rare returns"
+    },
+    "cid_023_athena_commando_f_knight": {
+      "name": "Red Knight",
+      "tier": "legacy",
+      "reason": "C1 shop, rare returns"
+    },
+    "cid_022_athena_commando_m_knight": {
+      "name": "Black Knight",
+      "tier": "exclusive",
+      "reason": "S2 BP Tier 70 (unobtainable)"
+    },
+    "cid_035_athena_commando_m_medieval": {
+      "name": "Blue Squire",
+      "tier": "exclusive",
+      "reason": "S2 BP (unobtainable)"
+    },
+    "glider_medieval": {
+      "name": "Royale Dragon",
+      "tier": "exclusive",
+      "reason": "S2 BP (unobtainable)"
+    },
+    "pickaxe_knight": {
+      "name": "Axecalibur",
+      "tier": "exclusive",
+      "reason": "S2 BP (unobtainable)"
+    },
+    "cid_038_athena_commando_f_disco": {
+      "name": "Funk Ops",
+      "tier": "legacy",
+      "reason": "C1 shop, rare returns"
+    },
+    "cid_039_athena_commando_m_disco": {
+      "name": "Mullet Marauder",
+      "tier": "legacy",
+      "reason": "C1 shop, rare returns"
+    },
+    "eid_027_m_athenaf_dance": {
+      "name": "Ride the Pony",
+      "tier": "exclusive",
+      "reason": "S2 BP (unobtainable)"
+    },
+    "eid_005": {
+      "name": "Floss",
+      "tier": "legacy",
+      "reason": "S2 BP, occasional returns"
+    },
+    "eid_006": {
+      "name": "The Worm",
+      "tier": "legacy",
+      "reason": "S2 BP, occasional returns"
+    },
+    "eid_loganpaul": {
+      "name": "Logan Paul Emote",
+      "tier": "exclusive",
+      "reason": "Icon series collab, may not return"
+    },
+    "bid_004_blackknight": {
+      "name": "Iron Cage",
+      "tier": "exclusive",
+      "reason": "S2 BP Black Knight style"
+    },
+    "bid_103_football": {
+      "name": "Football (various)",
+      "tier": "rare",
+      "reason": "FIFA/NFL collab, rare returns"
+    }
+  },
+  "banners": {
+    "ot1banner": {
+      "name": "Alpha Tester 1",
+      "reason": "Alpha tester — 1 playtest",
+      "tier": "exclusive"
+    },
+    "ot2banner": {
+      "name": "Alpha Tester 2",
+      "reason": "Alpha tester — 2 playtests",
+      "tier": "exclusive"
+    },
+    "ot3banner": {
+      "name": "Alpha Tester 3",
+      "reason": "Alpha tester — 3 playtests",
+      "tier": "exclusive"
+    },
+    "ot4banner": {
+      "name": "Alpha Tester 4",
+      "reason": "Alpha tester — 4 playtests",
+      "tier": "exclusive"
+    },
+    "ot5banner": {
+      "name": "Alpha Tester 5",
+      "reason": "Alpha tester — 5 playtests",
+      "tier": "exclusive"
+    },
+    "ot6banner": {
+      "name": "Alpha Tester 6",
+      "reason": "Alpha tester — 6 playtests",
+      "tier": "exclusive"
+    },
+    "ot7banner": {
+      "name": "Alpha Tester 7",
+      "reason": "Alpha tester — 7 playtests",
+      "tier": "exclusive"
+    },
+    "ot8banner": {
+      "name": "Alpha Tester 8",
+      "reason": "Alpha tester — 8 playtests",
+      "tier": "exclusive"
+    },
+    "ot9banner": {
+      "name": "Alpha Tester 9",
+      "reason": "Alpha tester — 9 playtests",
+      "tier": "exclusive"
+    },
+    "ot10banner": {
+      "name": "Alpha Tester 10",
+      "reason": "Alpha tester — 10 playtests",
+      "tier": "exclusive"
+    },
+    "ot11banner": {
+      "name": "Alpha Tester 11",
+      "reason": "Alpha tester — 11 playtests (max)",
+      "tier": "exclusive"
+    },
+    "otherbanner51": {
+      "name": "Paragon",
+      "reason": "Played Paragon before shutdown (2017–2018)",
+      "tier": "exclusive"
+    },
+    "newsletterbanner": {
+      "name": "Fortnite (F Banner)",
+      "reason": "Signed up to Fortnite newsletter (2017)",
+      "tier": "exclusive"
+    },
+    "standardbanner3": {
+      "name": "Beaker",
+      "reason": "Founder — Standard Edition",
+      "tier": "exclusive"
+    },
+    "standardbanner5": {
+      "name": "Bricks",
+      "reason": "Founder — Standard Edition",
+      "tier": "exclusive"
+    },
+    "standardbanner18": {
+      "name": "Broken Heart",
+      "reason": "Founder — Standard Edition",
+      "tier": "exclusive"
+    },
+    "standardbanner6": {
+      "name": "Chevrons",
+      "reason": "Founder — Standard Edition",
+      "tier": "exclusive"
+    },
+    "standardbanner7": {
+      "name": "Circle",
+      "reason": "Founder — Standard Edition",
+      "tier": "exclusive"
+    },
+    "standardbanner8": {
+      "name": "Coffee",
+      "reason": "Founder — Standard Edition",
+      "tier": "exclusive"
+    },
+    "standardbanner10": {
+      "name": "Diagonal Stripe",
+      "reason": "Founder — Standard Edition",
+      "tier": "exclusive"
+    },
+    "standardbanner11": {
+      "name": "Diamond",
+      "reason": "Founder — Standard Edition",
+      "tier": "exclusive"
+    },
+    "standardbanner14": {
+      "name": "Flower",
+      "reason": "Founder — Standard Edition",
+      "tier": "exclusive"
+    },
+    "standardbanner15": {
+      "name": "Heart",
+      "reason": "Founder — Standard Edition",
+      "tier": "exclusive"
+    },
+    "standardbanner16": {
+      "name": "Horizontal Stripe",
+      "reason": "Founder — Standard Edition",
+      "tier": "exclusive"
+    },
+    "standardbanner17": {
+      "name": "Lightning Cloud",
+      "reason": "Founder — Standard Edition",
+      "tier": "exclusive"
+    },
+    "standardbanner19": {
+      "name": "Llama",
+      "reason": "Founder — Standard Edition",
+      "tier": "exclusive"
+    },
+    "standardbanner20": {
+      "name": "Pickaxe",
+      "reason": "Founder — Standard Edition",
+      "tier": "exclusive"
+    },
+    "standardbanner22": {
+      "name": "Rocket",
+      "reason": "Founder — Standard Edition",
+      "tier": "exclusive"
+    },
+    "standardbanner23": {
+      "name": "Snowflake",
+      "reason": "Founder — Standard Edition",
+      "tier": "exclusive"
+    },
+    "standardbanner24": {
+      "name": "Spiral",
+      "reason": "Founder — Standard Edition",
+      "tier": "exclusive"
+    },
+    "standardbanner25": {
+      "name": "Stars",
+      "reason": "Founder — Standard Edition",
+      "tier": "exclusive"
+    },
+    "standardbanner27": {
+      "name": "V-Buck",
+      "reason": "Founder — Standard Edition",
+      "tier": "exclusive"
+    },
+    "standardbanner28": {
+      "name": "Vertical Stripe",
+      "reason": "Founder — Standard Edition",
+      "tier": "exclusive"
+    },
+    "standardbanner29": {
+      "name": "V Shape",
+      "reason": "Founder — Standard Edition",
+      "tier": "exclusive"
+    },
+    "standardbanner30": {
+      "name": "Warning",
+      "reason": "Founder — Standard Edition",
+      "tier": "exclusive"
+    },
+    "standardbanner31": {
+      "name": "Waves",
+      "reason": "Founder — Standard Edition",
+      "tier": "exclusive"
+    },
+    "foundertier1banner1": {
+      "name": "Trophy",
+      "reason": "Founder — Deluxe Edition",
+      "tier": "exclusive"
+    },
+    "foundertier1banner2": {
+      "name": "Constructor",
+      "reason": "Founder — Deluxe Edition",
+      "tier": "exclusive"
+    },
+    "foundertier1banner3": {
+      "name": "Soldier",
+      "reason": "Founder — Deluxe Edition",
+      "tier": "exclusive"
+    },
+    "foundertier1banner4": {
+      "name": "Durrr Burger",
+      "reason": "Founder — Deluxe Edition",
+      "tier": "exclusive"
+    },
+    "foundertier2banner1": {
+      "name": "Pizza",
+      "reason": "Founder — Deluxe Edition",
+      "tier": "exclusive"
+    },
+    "foundertier2banner2": {
+      "name": "Outlander",
+      "reason": "Founder — Deluxe Edition",
+      "tier": "exclusive"
+    },
+    "foundertier2banner3": {
+      "name": "Ninja",
+      "reason": "Founder — Deluxe Edition",
+      "tier": "exclusive"
+    },
+    "foundertier2banner4": {
+      "name": "Steel Wool",
+      "reason": "Founder — Deluxe Edition",
+      "tier": "exclusive"
+    },
+    "foundertier2banner5": {
+      "name": "Skull",
+      "reason": "Founder — Deluxe Edition",
+      "tier": "exclusive"
+    },
+    "foundertier2banner6": {
+      "name": "Wrench",
+      "reason": "Founder — Deluxe Edition",
+      "tier": "exclusive"
+    },
+    "foundertier3banner1": {
+      "name": "Yin Yang",
+      "reason": "Founder — Super Deluxe Edition",
+      "tier": "exclusive"
+    },
+    "foundertier3banner2": {
+      "name": "Radioactive",
+      "reason": "Founder — Super Deluxe Edition",
+      "tier": "exclusive"
+    },
+    "foundertier3banner3": {
+      "name": "Paintbrush",
+      "reason": "Founder — Super Deluxe Edition",
+      "tier": "exclusive"
+    },
+    "foundertier3banner4": {
+      "name": "Hot Dog",
+      "reason": "Founder — Super Deluxe Edition",
+      "tier": "exclusive"
+    },
+    "foundertier3banner5": {
+      "name": "Spider",
+      "reason": "Founder — Super Deluxe Edition",
+      "tier": "exclusive"
+    },
+    "foundertier4banner1": {
+      "name": "Comet",
+      "reason": "Founder — Super Deluxe Edition",
+      "tier": "exclusive"
+    },
+    "foundertier4banner2": {
+      "name": "Bomb 2",
+      "reason": "Founder — Super Deluxe Edition",
+      "tier": "exclusive"
+    },
+    "foundertier4banner3": {
+      "name": "Atom",
+      "reason": "Founder — Super Deluxe Edition",
+      "tier": "exclusive"
+    },
+    "foundertier4banner4": {
+      "name": "Bunny",
+      "reason": "Founder — Super Deluxe Edition",
+      "tier": "exclusive"
+    },
+    "foundertier4banner5": {
+      "name": "Cheese",
+      "reason": "Founder — Super Deluxe Edition",
+      "tier": "exclusive"
+    },
+    "foundertier5banner1": {
+      "name": "Gnome",
+      "reason": "Founder — Ultimate Edition",
+      "tier": "exclusive"
+    },
+    "foundertier5banner2": {
+      "name": "Poo",
+      "reason": "Founder — Ultimate Edition",
+      "tier": "exclusive"
+    },
+    "foundertier5banner3": {
+      "name": "T.E.D.D.Y.",
+      "reason": "Founder — Ultimate Edition",
+      "tier": "exclusive"
+    },
+    "foundertier5banner4": {
+      "name": "Banana",
+      "reason": "Founder — Ultimate Edition",
+      "tier": "exclusive"
+    },
+    "foundertier5banner5": {
+      "name": "Knife",
+      "reason": "Founder — Ultimate Edition",
+      "tier": "exclusive"
+    },
+    "achievementgognome": {
+      "name": "Go Gnome!",
+      "reason": "STW — Destroy 100 Garden Gnomes",
+      "tier": "rare"
+    },
+    "achievementguardianangel": {
+      "name": "Guardian Angel",
+      "reason": "STW — Save 10,000 Survivors",
+      "tier": "rare"
+    },
+    "achievementplayswellwithothers": {
+      "name": "Plays Well with Others",
+      "reason": "STW — 1,000 Play With Others missions",
+      "tier": "rare"
+    },
+    "achievementtalentedbuilder": {
+      "name": "Talented Builder",
+      "reason": "STW — Build 500,000 Structures",
+      "tier": "rare"
+    },
+    "achievementunspeakablehorrors": {
+      "name": "Unspeakable Horrors",
+      "reason": "STW — Kill 20,000 Mist Monsters",
+      "tier": "rare"
+    },
+    "achievementworldexplorer": {
+      "name": "World Explorer",
+      "reason": "STW — Fully explore 1,500 zones",
+      "tier": "rare"
+    },
+    "achievementlootlegend": {
+      "name": "Loot Legend",
+      "reason": "STW — Loot 300 Treasure Chests",
+      "tier": "rare"
+    },
+    "endurancewave30theater01": {
+      "name": "Stonewood Endurance",
+      "reason": "STW — Survived 30 waves in Stonewood",
+      "tier": "rare"
+    },
+    "endurancewave30theater02": {
+      "name": "Plankerton Endurance",
+      "reason": "STW — Survived 30 waves in Plankerton",
+      "tier": "rare"
+    },
+    "endurancewave30theater03": {
+      "name": "Canny Valley Endurance",
+      "reason": "STW — Survived 30 waves in Canny Valley",
+      "tier": "rare"
+    },
+    "endurancewave30theater04": {
+      "name": "Twine Peaks Endurance",
+      "reason": "STW — Survived 30 waves in Twine Peaks",
+      "tier": "rare"
+    },
+    "winter2018wave30complete": {
+      "name": "Burning Crown",
+      "reason": "Frostnite — 30 waves PL128",
+      "tier": "exclusive"
+    },
+    "winter2018beartrapfoot": {
+      "name": "Bear Trap",
+      "reason": "Frostnite Week 1 — Frosty Turf",
+      "tier": "exclusive"
+    },
+    "winter2018iciclecluster": {
+      "name": "Icicle Cluster",
+      "reason": "Frostnite Week 2 — Merry Melee",
+      "tier": "exclusive"
+    },
+    "winter2018crownflame": {
+      "name": "Snowman in Danger",
+      "reason": "Frostnite Week 3 — New Wave Holiday",
+      "tier": "exclusive"
+    },
+    "winter2018tower": {
+      "name": "Castle Tower",
+      "reason": "Frostnite Week 4 — Superheated",
+      "tier": "exclusive"
+    },
+    "winter2018gingerbreadman": {
+      "name": "Sad Gingerbread Man",
+      "reason": "Frostnite Week 5 — Special Delivery",
+      "tier": "exclusive"
+    },
+    "winter2018cooker": {
+      "name": "Cooker",
+      "reason": "Frostnite Week 6 — Top It Off",
+      "tier": "exclusive"
+    },
+    "winter2018snowmanburied": {
+      "name": "Buried Snowman",
+      "reason": "Frostnite Week 7–8 — Final Frost",
+      "tier": "exclusive"
+    },
+    "starlightbanner1": {
+      "name": "The Crypts",
+      "reason": "STW Dungeons — The Crypts pt 3",
+      "tier": "exclusive"
+    },
+    "starlightbanner2": {
+      "name": "The Inferno",
+      "reason": "STW Dungeons — Inferno's Last Stand",
+      "tier": "exclusive"
+    },
+    "starlightbanner3": {
+      "name": "The Grotto",
+      "reason": "STW Dungeons — The Grotto pt 3",
+      "tier": "exclusive"
+    },
+    "starlightbanner4": {
+      "name": "The Labyrinth",
+      "reason": "STW Dungeons — The Labyrinth pt 3",
+      "tier": "exclusive"
+    },
+    "brs18_sciencedungeonstw": {
+      "name": "The Lab",
+      "reason": "STW Dungeons — The Lab pt 3",
+      "tier": "exclusive"
+    },
+    "starlightbanner5": {
+      "name": "Dungeons Quests",
+      "reason": "STW Dungeons — Daily Dungeon Destroyer",
+      "tier": "exclusive"
+    },
+    "starlightbanner6": {
+      "name": "Dungeons Champion",
+      "reason": "STW Dungeons — All Dungeons PL140",
+      "tier": "exclusive"
+    },
+    "maydayiconnormal": {
+      "name": "Normal (Hit The Road)",
+      "reason": "STW — Hit The Road, no damage",
+      "tier": "exclusive"
+    },
+    "maydayiconhard": {
+      "name": "Hard (Hit The Road)",
+      "reason": "STW — Hit The Road PL140, no damage",
+      "tier": "exclusive"
+    },
+    "wargamesanomaly": {
+      "name": "Anomaly Rifts",
+      "reason": "STW Wargames — Denied Simulation",
+      "tier": "exclusive"
+    },
+    "wargamesriotcity": {
+      "name": "Double Trouble",
+      "reason": "STW Wargames — Double Trouble",
+      "tier": "exclusive"
+    },
+    "wargamespods": {
+      "name": "Jungle Pod",
+      "reason": "STW Wargames — Mist Pods Simulation",
+      "tier": "exclusive"
+    },
+    "wargameslava": {
+      "name": "Lava Pools",
+      "reason": "STW Wargames — Hot Spots Simulation",
+      "tier": "exclusive"
+    },
+    "wargamesmeteor": {
+      "name": "Meteors",
+      "reason": "STW Wargames — Space Rocks Simulation",
+      "tier": "exclusive"
+    },
+    "wargamesoverload": {
+      "name": "Overload",
+      "reason": "STW Wargames — Meltdown Simulation",
+      "tier": "exclusive"
+    },
+    "wargamesgenerators": {
+      "name": "Portable Generator",
+      "reason": "STW Wargames — Safety Zone Simulation",
+      "tier": "exclusive"
+    },
+    "wargamestprifts": {
+      "name": "Teleportation Rifts",
+      "reason": "STW Wargames — Shortcut Simulation",
+      "tier": "exclusive"
+    },
+    "wargamestelebomb": {
+      "name": "Teleporting Bomb",
+      "reason": "STW Wargames — Quantum Countdown",
+      "tier": "exclusive"
+    },
+    "wargamestiki": {
+      "name": "Tiki Trouble",
+      "reason": "STW Wargames — Hexed Simulation",
+      "tier": "exclusive"
+    },
+    "wargamestornado": {
+      "name": "Tornado",
+      "reason": "STW Wargames — Torn Apart Simulation",
+      "tier": "exclusive"
+    },
+    "survivalbannerholidayeasy": {
+      "name": "Holiday Survival (Easy)",
+      "reason": "Survive the Storm — Holiday Easy",
+      "tier": "exclusive"
+    },
+    "survivalbannerholidaymed": {
+      "name": "Holiday Survival (Medium)",
+      "reason": "Survive the Storm — Holiday Medium",
+      "tier": "exclusive"
+    },
+    "survivalbannerholidayhard": {
+      "name": "Holiday Survival (Hard)",
+      "reason": "Survive the Storm — Holiday Hard",
+      "tier": "exclusive"
+    },
+    "hordebanner2018stonewood": {
+      "name": "Challenge the Horde (Stonewood)",
+      "reason": "Challenge the Horde — Stonewood",
+      "tier": "exclusive"
+    },
+    "hordebanner2018plankerton": {
+      "name": "Challenge the Horde (Plankerton)",
+      "reason": "Challenge the Horde — Plankerton",
+      "tier": "exclusive"
+    },
+    "hordebanner2018cannyvalley": {
+      "name": "Challenge the Horde (Canny Valley)",
+      "reason": "Challenge the Horde — Canny Valley",
+      "tier": "exclusive"
+    },
+    "hordebanner2018twinepeaks": {
+      "name": "Challenge the Horde (Twine Peaks)",
+      "reason": "Challenge the Horde — Twine Peaks",
+      "tier": "exclusive"
+    },
+    "survivalbannerstorm2018easy": {
+      "name": "Survive the Storm (Level 15)",
+      "reason": "Survive the Storm — Level 15",
+      "tier": "exclusive"
+    },
+    "survivalbannerstorm2018med": {
+      "name": "Survive the Storm (Level 40)",
+      "reason": "Survive the Storm — Level 40",
+      "tier": "exclusive"
+    },
+    "survivalbannerstorm2018hard": {
+      "name": "Survive the Storm (Level 70)",
+      "reason": "Survive the Storm — Level 70",
+      "tier": "exclusive"
+    },
+    "influencerbanner1": {
+      "name": "Arazhul",
+      "reason": "STW — Search for Survivors (influencer)",
+      "tier": "exclusive"
+    },
+    "influencerbanner3": {
+      "name": "Beanie",
+      "reason": "STW — Search for Survivors (influencer)",
+      "tier": "exclusive"
+    },
+    "influencerbanner20": {
+      "name": "Anas (MrLebledart)",
+      "reason": "STW — Search for Survivors (influencer)",
+      "tier": "exclusive"
+    },
+    "influencerbanner21": {
+      "name": "Makina",
+      "reason": "STW — Search for Survivors (influencer)",
+      "tier": "exclusive"
+    },
+    "influencerbanner26": {
+      "name": "Muselk",
+      "reason": "STW — Search for Survivors (influencer)",
+      "tier": "exclusive"
+    },
+    "influencerbanner34": {
+      "name": "Siphano",
+      "reason": "STW — Search for Survivors (influencer)",
+      "tier": "exclusive"
+    },
+    "influencerbanner38": {
+      "name": "Unreal Engine",
+      "reason": "STW — Search for Survivors (influencer)",
+      "tier": "exclusive"
+    },
+    "influencerbanner41": {
+      "name": "windy31",
+      "reason": "STW — Search for Survivors (influencer)",
+      "tier": "exclusive"
+    },
+    "influencerbanner49": {
+      "name": "Drae",
+      "reason": "STW — Search for Survivors (influencer)",
+      "tier": "exclusive"
+    },
+    "influencerbanner50": {
+      "name": "Blitz",
+      "reason": "STW — Search for Survivors (influencer)",
+      "tier": "exclusive"
+    },
+    "otherbanner59": {
+      "name": "Robo Ready",
+      "reason": "STW — Search for Survivors commander",
+      "tier": "exclusive"
+    },
+    "brseason01": {
+      "name": "Battle Bus",
+      "reason": "BR Season 1 — Reach Level 10 (Season Shop)",
+      "tier": "exclusive"
+    },
+    "brseason06seasonlevel100": {
+      "name": "Season 6 Level 100",
+      "reason": "BR S6 — Reach Level 100",
+      "tier": "rare"
+    },
+    "brseason07seasonlevel100": {
+      "name": "Season 7 Level 100",
+      "reason": "BR S7 — Reach Level 100",
+      "tier": "rare"
+    },
+    "brs8level100": {
+      "name": "Season 8 Level 100",
+      "reason": "BR S8 — Reach Level 100",
+      "tier": "rare"
+    },
+    "brs9lvl100": {
+      "name": "Season 9 Level 100",
+      "reason": "BR S9 — Reach Level 100",
+      "tier": "rare"
+    },
+    "brs10level100": {
+      "name": "Season X Level 100",
+      "reason": "BR SX — Reach Level 100",
+      "tier": "rare"
+    },
+    "brs10blackmondayteaser": {
+      "name": "Batman",
+      "reason": "Promotional — YouTube Premiere watch",
+      "tier": "exclusive"
+    },
+    "brs17_referafriendtaxi": {
+      "name": "Drive Shaft",
+      "reason": "Refer-a-Friend reward (Season 7)",
+      "tier": "exclusive"
+    },
+    "brs12_brazildrum": {
+      "name": "Drum",
+      "reason": "Promotional code — Brazil event",
+      "tier": "exclusive"
+    },
+    "bannercupa": {
+      "name": "Trophy A",
+      "reason": "Friday Nite Fortnite Tournament",
+      "tier": "exclusive"
+    },
+    "bannercupb": {
+      "name": "Trophy B",
+      "reason": "Friday Nite Fortnite Tournament",
+      "tier": "exclusive"
+    },
+    "bannercupc": {
+      "name": "Trophy C",
+      "reason": "Friday Nite Fortnite Tournament",
+      "tier": "exclusive"
+    },
+    "bannercupd": {
+      "name": "Trophy D",
+      "reason": "Friday Nite Fortnite Tournament",
+      "tier": "exclusive"
+    },
+    "bannercupe": {
+      "name": "Trophy E",
+      "reason": "Friday Nite Fortnite Tournament",
+      "tier": "exclusive"
+    },
+    "bannercupf": {
+      "name": "Trophy F",
+      "reason": "Friday Nite Fortnite Tournament",
+      "tier": "exclusive"
+    },
+    "brskirmishbushbandits": {
+      "name": "Bush Bandits",
+      "reason": "Fall Skirmish 2018",
+      "tier": "exclusive"
+    },
+    "brskirmishdustydogs": {
+      "name": "Dusty Dogs",
+      "reason": "Fall Skirmish 2018",
+      "tier": "exclusive"
+    },
+    "brskirmishfortknights": {
+      "name": "Fort Knights",
+      "reason": "Fall Skirmish 2018",
+      "tier": "exclusive"
+    },
+    "brskirmishluckyllamas": {
+      "name": "Lucky Llamas",
+      "reason": "Fall Skirmish 2018",
+      "tier": "exclusive"
+    },
+    "brskirmishriftraiders": {
+      "name": "Rift Raiders",
+      "reason": "Fall Skirmish 2018",
+      "tier": "exclusive"
+    },
+    "brs19_showdowntomato": {
+      "name": "Hey Stan",
+      "reason": "Showdown promo code",
+      "tier": "exclusive"
+    },
+    "brs19_showdownpanda": {
+      "name": "Panda Beats",
+      "reason": "Showdown promo code",
+      "tier": "exclusive"
+    },
+    "brs19_showdownreaper": {
+      "name": "Repaz",
+      "reason": "Showdown promo code",
+      "tier": "exclusive"
+    },
+    "brs22_showdown_co": {
+      "name": "Coqto",
+      "reason": "Showdown promo code",
+      "tier": "exclusive"
+    },
+    "brs22_showdown_mae": {
+      "name": "Maevys",
+      "reason": "Showdown promo code",
+      "tier": "exclusive"
+    },
+    "brs22_showdown_pi": {
+      "name": "PirAStack",
+      "reason": "Showdown promo code",
+      "tier": "exclusive"
+    },
+    "brs22_showdown_zet": {
+      "name": "ZetFar",
+      "reason": "Showdown promo code",
+      "tier": "exclusive"
+    },
+    "brseason02bush": {
+      "name": "Bush (S2 BP)",
+      "reason": "BR S2 Battle Pass — Tier 3",
+      "tier": "rare"
+    },
+    "brseason02salt": {
+      "name": "Salt (S2 BP)",
+      "reason": "BR S2 Battle Pass — Tier 8",
+      "tier": "rare"
+    },
+    "brseason02lionherald": {
+      "name": "Lion Herald (S2 BP)",
+      "reason": "BR S2 Battle Pass — Tier 10",
+      "tier": "rare"
+    },
+    "brseason03egg": {
+      "name": "Egg (S3 BP)",
+      "reason": "BR S3 Battle Pass — Tier 3",
+      "tier": "rare"
+    }
+  }
+}
