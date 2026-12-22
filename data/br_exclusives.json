@@ -518,6 +518,91 @@
       "name": "Ghoul Trooper",
       "tier": "rare",
       "reason": "OG Halloween (Pink style for 2017 buyers)"
+    },
+    "pickaxe_id_237_warpaint": {
+      "name": "Mean Streak",
+      "tier": "founder",
+      "reason": "STW Founder's Pack pickaxe"
+    },
+    "pickaxe_id_153_roseleader": {
+      "name": "Rose Glow",
+      "tier": "founder",
+      "reason": "STW Founder's Pack pickaxe"
+    },
+    "glider_id_161_roseleader": {
+      "name": "Rose Rider",
+      "tier": "founder",
+      "reason": "STW Founder's Pack glider"
+    },
+    "glider_id_117_warpaint": {
+      "name": "Wild Streak",
+      "tier": "founder",
+      "reason": "STW Founder's Pack glider"
+    },
+    "pickaxe_id_stw001_tier_1": {
+      "name": "Ol' Woody",
+      "tier": "stw_pick",
+      "reason": "STW Tier 1 Pickaxe"
+    },
+    "pickaxe_id_stw007_basic": {
+      "name": "Basic Basher",
+      "tier": "stw_pick",
+      "reason": "STW Tier 2 Pickaxe"
+    },
+    "pickaxe_id_stw002_tier_3": {
+      "name": "Tech Axe",
+      "tier": "stw_pick",
+      "reason": "STW Tier 3 Pickaxe"
+    },
+    "pickaxe_id_stw003_tier_4": {
+      "name": "Hydraulic Wrecker",
+      "tier": "stw_pick",
+      "reason": "STW Tier 4 Pickaxe"
+    },
+    "pickaxe_id_stw004_tier_5": {
+      "name": "Vindertech Elite",
+      "tier": "stw_pick",
+      "reason": "STW Tier 5 Pickaxe"
+    },
+    "pickaxe_id_stw005_tier_6": {
+      "name": "Laser Pick",
+      "tier": "stw_pick",
+      "reason": "STW Tier 6 Pickaxe"
+    },
+    "pickaxe_id_stw006_tier_7": {
+      "name": "Axehammer",
+      "tier": "stw_pick",
+      "reason": "STW Tier 7 Pickaxe"
+    },
+    "bid_224_techopsblue": {
+      "name": "Carbon Pack",
+      "tier": "psplus",
+      "reason": "PS Plus Celebration Pack #5"
+    },
+    "spray_stw": {
+      "name": "Kyle's Construction",
+      "tier": "event",
+      "reason": "STW Community Goal spray"
+    },
+    "wrap_223_fryangles": {
+      "name": "Fryangles",
+      "tier": "promo",
+      "reason": "Houseparty Trivia exclusive wrap"
+    },
+    "spid_196_carnavala": {
+      "name": "Cuddle Mask",
+      "tier": "promo",
+      "reason": "Carnaval 2020 code spray"
+    },
+    "spray_cindermax_fireball": {
+      "name": "Fire Friend",
+      "tier": "promo",
+      "reason": "Code exclusive spray"
+    },
+    "emoji_s31_sparkselegantlily2": {
+      "name": "Corazón",
+      "tier": "promo",
+      "reason": "Code exclusive emoticon"
     }
   },
   "banners": {
