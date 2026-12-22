@@ -1365,6 +1365,11 @@
       "name": "Egg (S3 BP)",
       "reason": "BR S3 Battle Pass — Tier 3",
       "tier": "rare"
+    },
+    "banner_stw": {
+      "name": "STW Community Goal",
+      "tier": "event",
+      "reason": "STW Community Goal Banner"
     }
   }
 }
