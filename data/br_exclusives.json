@@ -1,5 +1,5 @@
 {
-  "version": 1,
+  "version": 2,
   "shopAppearanceThreshold": 3,
   "earlySeasonCutoff": 5,
   "exclusiveTags": [
@@ -14,255 +14,510 @@
     "Cosmetics.Source.Xbox"
   ],
   "cosmetics": {
-    "cid_001_athena_commando_f_default": {
-      "name": "Recruit",
-      "tier": "legacy",
-      "reason": "Default S1"
-    },
-    "cid_002_athena_commando_f": {
-      "name": "Ramirez",
-      "tier": "legacy",
-      "reason": "S1 Battle Pass"
-    },
-    "cid_003_athena_commando_f_default": {
-      "name": "Jonesy",
-      "tier": "legacy",
-      "reason": "Default S1"
-    },
-    "bid_001_athena": {
-      "name": "Clucker",
-      "tier": "exclusive",
-      "reason": "S1 BP Tier 5 (unobtainable)"
-    },
-    "pickaxe_lock_athena": {
-      "name": "AC/DC",
-      "tier": "exclusive",
-      "reason": "S1 BP (unobtainable)"
-    },
-    "glider_raven": {
-      "name": "Feathered Flyer",
-      "tier": "exclusive",
-      "reason": "S1 BP (unobtainable)"
-    },
-    "cid_030_athena_commando_m_halloween": {
-      "name": "Ghoul Trooper",
-      "tier": "rare",
-      "reason": "S2 BP + few shop returns"
-    },
-    "cid_029_athena_commando_f_halloween": {
-      "name": "Skull Trooper",
-      "tier": "rare",
-      "reason": "S2 BP + few shop returns"
-    },
-    "pickaxe_skull": {
-      "name": "Skull Sickle",
-      "tier": "rare",
-      "reason": "S2 BP (unobtainable)"
-    },
-    "cid_028_athena_commando_f": {
-      "name": "Renegade Raider",
-      "tier": "exclusive",
-      "reason": "S1 Shop (level 20 req, never returned)"
-    },
-    "cid_017_athena_commando_m": {
-      "name": "Aerial Assault Trooper",
-      "tier": "exclusive",
-      "reason": "S1 Shop, never returned"
-    },
-    "cid_116_athena_commando_m_psplus": {
-      "name": "Blue Striker",
-      "tier": "exclusive",
-      "reason": "PS Plus exclusive"
-    },
-    "cid_117_athena_commando_f_psplus": {
-      "name": "Blue Team Leader",
-      "tier": "exclusive",
-      "reason": "PS Plus exclusive"
-    },
-    "bid_023_bluestriker": {
-      "name": "Blue Shift",
-      "tier": "exclusive",
-      "reason": "PS Plus exclusive"
-    },
-    "cid_152_athena_commando_m_neon": {
-      "name": "Honor Guard",
-      "tier": "exclusive",
-      "reason": "Huawei device exclusive"
-    },
-    "cid_162_athena_commando_f_carbide": {
+    "cid_175_athena_commando_m_celestial": {
       "name": "Galaxy",
-      "tier": "exclusive",
+      "tier": "device",
+      "reason": "Samsung Galaxy Note 9 / Tab S4 exclusive"
+    },
+    "pickaxe_id_116_celestial": {
+      "name": "Stellar Axe",
+      "tier": "device",
+      "reason": "Samsung Galaxy exclusive"
+    },
+    "bid_138_celestial": {
+      "name": "Galactic Disc",
+      "tier": "device",
+      "reason": "Samsung Galaxy exclusive"
+    },
+    "glider_id_090_celestial": {
+      "name": "Discovery",
+      "tier": "device",
       "reason": "Samsung Galaxy exclusive"
     },
     "cid_313_athena_commando_m_kpopfashion": {
-      "name": "Ikonik",
-      "tier": "exclusive",
+      "name": "IKONIK",
+      "tier": "device",
       "reason": "Samsung Galaxy S10 exclusive"
     },
-    "cid_480_athena_commando_f_ironmanevent": {
-      "name": "Eon",
-      "tier": "exclusive",
-      "reason": "Xbox One S bundle exclusive"
+    "eid_kpopdance03": {
+      "name": "Scenario",
+      "tier": "device",
+      "reason": "Samsung Galaxy S10 exclusive emote"
     },
-    "cid_vip_athena_commando_m_galileogondola": {
-      "name": "The Reaper (OG)",
-      "tier": "exclusive",
-      "reason": "S3 BP max tier (unobtainable)"
+    "cid_479_athena_commando_f_davinci": {
+      "name": "Glow",
+      "tier": "device",
+      "reason": "Samsung Galaxy device exclusive"
     },
-    "cid_084_athena_commando_m_primalhunter": {
-      "name": "Havoc",
-      "tier": "exclusive",
-      "reason": "Twitch Prime Pack 1"
-    },
-    "cid_085_athena_commando_f_primalhunter": {
-      "name": "Sub Commander",
-      "tier": "exclusive",
-      "reason": "Twitch Prime Pack 1"
-    },
-    "cid_119_athena_commando_m_twitchprime2": {
-      "name": "Trailblazer",
-      "tier": "exclusive",
-      "reason": "Twitch Prime Pack 2"
-    },
-    "cid_120_athena_commando_f_twitchprime2": {
-      "name": "Triage Trooper",
-      "tier": "exclusive",
-      "reason": "Twitch Prime Pack 2"
-    },
-    "cid_093_athena_commando_f_starter_fortnitefashion": {
-      "name": "Counterattack",
-      "tier": "exclusive",
-      "reason": "Deep Freeze Bundle"
-    },
-    "cid_087_athena_commando_m_starter_stylist": {
-      "name": "Frostbite",
-      "tier": "exclusive",
-      "reason": "Deep Freeze Bundle"
+    "eid_davinci": {
+      "name": "Levitate",
+      "tier": "device",
+      "reason": "Samsung Galaxy Glow exclusive emote"
     },
     "cid_342_athena_commando_m_streetracermetallic": {
-      "name": "World Cup Glider",
-      "tier": "exclusive",
-      "reason": "2019 World Cup participant"
+      "name": "Honor Guard",
+      "tier": "device",
+      "reason": "Honor View 20 exclusive"
     },
-    "glider_id_070_worldcup": {
-      "name": "Webshot",
-      "tier": "exclusive",
-      "reason": "World Cup 2019"
+    "cid_434_athena_commando_f_stealthhonor": {
+      "name": "Wonder",
+      "tier": "device",
+      "reason": "Honor 20 exclusive"
     },
-    "bid_285_worldcup": {
-      "name": "Crib",
-      "tier": "exclusive",
-      "reason": "World Cup 2019"
+    "cid_386_athena_commando_m_streetopsstealth": {
+      "name": "Stealth Reflex",
+      "tier": "device",
+      "reason": "Nvidia GeForce GTX bundle exclusive"
     },
-    "pickaxe_id_211_accountmerge": {
-      "name": "Minty Pickaxe",
-      "tier": "exclusive",
-      "reason": "GameStop Minty Legends Pack"
+    "glider_id_137_streetopsstealth": {
+      "name": "Stealth Pivot",
+      "tier": "device",
+      "reason": "Nvidia GeForce GTX bundle exclusive"
     },
-    "cid_740_athena_commando_m_accountmerge": {
-      "name": "Guff",
-      "tier": "exclusive",
-      "reason": "Minty Legends Pack"
+    "pickaxe_id_189_streetopsstealth": {
+      "name": "Stealth Angular Axe",
+      "tier": "device",
+      "reason": "Nvidia GeForce GTX bundle exclusive"
     },
-    "cid_096_athena_commando_f_wintercamo": {
-      "name": "Whiteout",
+    "bid_249_streetopsstealth": {
+      "name": "Stealth Response Unit",
+      "tier": "device",
+      "reason": "Nvidia GeForce GTX bundle exclusive"
+    },
+    "cid_259_athena_commando_m_streetops": {
+      "name": "Reflex",
       "tier": "rare",
-      "reason": "< 3 shop appearances"
+      "reason": "Nvidia GTX bundle / removed from shop"
     },
-    "cid_097_athena_commando_m_wintercamo": {
-      "name": "Blackout",
-      "tier": "rare",
-      "reason": "< 3 shop appearances"
+    "cid_783_athena_commando_m_aquajacket": {
+      "name": "Surf Strider",
+      "tier": "device",
+      "reason": "Intel Splash Squadron promo exclusive"
     },
-    "cid_098_athena_commando_m_bluesamurai": {
-      "name": "Hime",
-      "tier": "rare",
-      "reason": "< 3 shop appearances"
+    "cid_183_athena_commando_m_modernmilitaryred": {
+      "name": "Double Helix",
+      "tier": "console",
+      "reason": "Nintendo Switch bundle exclusive"
     },
-    "cid_099_athena_commando_f_bluesamurai": {
-      "name": "Hime",
-      "tier": "rare",
-      "reason": "< 3 shop appearances"
+    "bid_114_modernmilitaryred": {
+      "name": "Telemetry",
+      "tier": "console",
+      "reason": "Nintendo Switch Double Helix exclusive"
     },
-    "pickaxe_id_015_holidaypickaxe": {
-      "name": "Candy Axe",
-      "tier": "rare",
-      "reason": "Holiday 2017, rarely returns"
+    "pickaxe_id_099_modernmilitaryred": {
+      "name": "Pinpoint",
+      "tier": "console",
+      "reason": "Nintendo Switch Double Helix exclusive"
     },
-    "cid_073_athena_commando_f_egypt": {
-      "name": "Nefertiti",
-      "tier": "rare",
-      "reason": "Very few shop appearances"
+    "glider_id_075_modernmilitaryred": {
+      "name": "Rotor",
+      "tier": "console",
+      "reason": "Nintendo Switch Double Helix exclusive"
     },
-    "cid_033_athena_commando_f_medieval": {
-      "name": "Valkyrie",
-      "tier": "legacy",
-      "reason": "C1 shop, rare returns"
+    "cid_757_athena_commando_f_wildcat": {
+      "name": "Wildcat",
+      "tier": "console",
+      "reason": "Nintendo Switch Wildcat bundle exclusive"
     },
-    "cid_023_athena_commando_f_knight": {
-      "name": "Red Knight",
-      "tier": "legacy",
-      "reason": "C1 shop, rare returns"
+    "bid_521_wildcat": {
+      "name": "Sleek Strike",
+      "tier": "console",
+      "reason": "Nintendo Switch Wildcat exclusive"
     },
-    "cid_022_athena_commando_m_knight": {
-      "name": "Black Knight",
-      "tier": "exclusive",
-      "reason": "S2 BP Tier 70 (unobtainable)"
+    "pickaxe_id_398_wildcatfemale": {
+      "name": "Electri-claw",
+      "tier": "console",
+      "reason": "Nintendo Switch Wildcat exclusive"
+    },
+    "cid_174_athena_commando_f_carbidewhite": {
+      "name": "Eon",
+      "tier": "console",
+      "reason": "Xbox One S Eon bundle exclusive"
+    },
+    "pickaxe_id_077_carbidewhite": {
+      "name": "Resonator",
+      "tier": "console",
+      "reason": "Xbox One S Eon exclusive"
+    },
+    "glider_id_056_carbidewhite": {
+      "name": "Aurora",
+      "tier": "console",
+      "reason": "Xbox One S Eon exclusive"
+    },
+    "cid_371_athena_commando_m_speedymidnight": {
+      "name": "Dark Vertex",
+      "tier": "console",
+      "reason": "Xbox One S Dark Vertex bundle exclusive"
+    },
+    "bid_234_speedymidnight": {
+      "name": "Dark Deflector",
+      "tier": "console",
+      "reason": "Xbox One S Dark Vertex exclusive"
+    },
+    "pickaxe_id_178_speedymidnight": {
+      "name": "Dark Razor",
+      "tier": "console",
+      "reason": "Xbox One S Dark Vertex exclusive"
+    },
+    "glider_id_131_speedymidnight": {
+      "name": "Dark Forerunner",
+      "tier": "console",
+      "reason": "Xbox One S Dark Vertex exclusive"
+    },
+    "cid_516_athena_commando_m_blackwidowrogue": {
+      "name": "Rogue Spider Knight",
+      "tier": "console",
+      "reason": "Xbox One Rogue Spider Knight bundle"
+    },
+    "bid_346_blackwidowrogue": {
+      "name": "Rogue Spider Shield",
+      "tier": "console",
+      "reason": "Xbox One Rogue Spider Knight bundle"
+    },
+    "cid_850_athena_commando_f_skullbritecube": {
+      "name": "Dark Skully",
+      "tier": "console",
+      "reason": "Xbox Series S Dark Skully bundle"
+    },
+    "bid_604_skullbritecube": {
+      "name": "Dark Skully Satchel",
+      "tier": "console",
+      "reason": "Xbox Series S Dark Skully bundle"
+    },
+    "character_masterkeyorder": {
+      "name": "Huntmaster Saber",
+      "tier": "console",
+      "reason": "Xbox Series S Gilded Hunter bundle"
+    },
+    "cid_441_athena_commando_f_cyberscavengerblue": {
+      "name": "Neo Versa",
+      "tier": "console",
+      "reason": "PS4 Neo Versa bundle exclusive"
+    },
+    "bid_288_cyberscavengerfemaleblue": {
+      "name": "Neo Phrenzy",
+      "tier": "console",
+      "reason": "PS4 Neo Versa bundle exclusive"
+    },
+    "cid_113_athena_commando_m_blueace": {
+      "name": "Royale Bomber",
+      "tier": "console",
+      "reason": "PS4 Royale Bomber bundle exclusive"
+    },
+    "cid_660_athena_commando_f_bandageninjablue": {
+      "name": "Indigo Kuno",
+      "tier": "psplus",
+      "reason": "PlayStation Generations Cup exclusive"
+    },
+    "cid_052_athena_commando_f_psblue": {
+      "name": "Blue Team Leader",
+      "tier": "psplus",
+      "reason": "PS Plus Celebration Pack 1"
+    },
+    "cid_138_athena_commando_m_psburnout": {
+      "name": "Blue Striker",
+      "tier": "psplus",
+      "reason": "PS Plus Celebration Pack 2"
+    },
+    "bid_055_psburnout": {
+      "name": "Blue Shift",
+      "tier": "psplus",
+      "reason": "PS Plus Celebration Pack 2"
+    },
+    "cid_296_athena_commando_m_math": {
+      "name": "Prodigy",
+      "tier": "psplus",
+      "reason": "PS Plus Celebration Pack"
+    },
+    "cid_360_athena_commando_m_techopsblue": {
+      "name": "Carbon Commando",
+      "tier": "psplus",
+      "reason": "PS Plus Celebration Pack"
+    },
+    "cid_657_athena_commando_f_techopsblue": {
+      "name": "Trilogy",
+      "tier": "psplus",
+      "reason": "PS Plus Celebration Pack"
+    },
+    "cid_711_athena_commando_m_longshorts": {
+      "name": "Point Patroller",
+      "tier": "psplus",
+      "reason": "PS Plus Celebration Pack"
+    },
+    "cid_926_athena_commando_f_streetfashiondiamond": {
+      "name": "Cloud Striker",
+      "tier": "psplus",
+      "reason": "PS Plus Celebration Pack"
+    },
+    "cid_a_297_athena_commando_f_network": {
+      "name": "Sultura",
+      "tier": "psplus",
+      "reason": "PS Plus Celebration Pack"
+    },
+    "pickaxe_id_294_candycane": {
+      "name": "Merry Mint Axe",
+      "tier": "promo",
+      "reason": "Retail Minty promo code"
+    },
+    "eid_bollywood": {
+      "name": "Bhangra Boogie",
+      "tier": "promo",
+      "reason": "OnePlus promo emote"
+    },
+    "cid_515_athena_commando_m_barbequelarry": {
+      "name": "Psycho Bandit",
+      "tier": "promo",
+      "reason": "Borderlands 3 / Epic promo bundle"
+    },
+    "petcarrier_013_bbqlarry": {
+      "name": "Claptrap",
+      "tier": "promo",
+      "reason": "Borderlands 3 promo back bling"
+    },
+    "pickaxe_id_265_barbequelarry1h": {
+      "name": "Psycho Buzz Axes",
+      "tier": "promo",
+      "reason": "Borderlands 3 promo pickaxe"
+    },
+    "cid_089_athena_commando_m_retrogrey": {
+      "name": "Havoc",
+      "tier": "twitch",
+      "reason": "Twitch Prime Pack #1"
+    },
+    "cid_085_athena_commando_m_twitch": {
+      "name": "Sub Commander",
+      "tier": "twitch",
+      "reason": "Twitch Prime Pack #1"
+    },
+    "bid_029_retrogrey": {
+      "name": "Backup Plan",
+      "tier": "twitch",
+      "reason": "Twitch Prime Pack #1"
+    },
+    "glider_id_018_twitch": {
+      "name": "Slipstream",
+      "tier": "twitch",
+      "reason": "Twitch Prime Pack #1"
+    },
+    "cid_114_athena_commando_f_tacticalwoodland": {
+      "name": "Trailblazer",
+      "tier": "twitch",
+      "reason": "Twitch Prime Pack #2"
+    },
+    "bid_049_tacticalwoodland": {
+      "name": "True North",
+      "tier": "twitch",
+      "reason": "Twitch Prime Pack #2"
+    },
+    "pickaxe_id_044_tacticalurbanhammer": {
+      "name": "Tenderizer",
+      "tier": "twitch",
+      "reason": "Twitch Prime Pack #2"
+    },
+    "eid_hiphop01": {
+      "name": "Freestylin'",
+      "tier": "twitch",
+      "reason": "Twitch Prime Pack #2 emote"
+    },
+    "cid_096_athena_commando_f_founder": {
+      "name": "Rose Team Leader",
+      "tier": "founder",
+      "reason": "STW Founder's Pack exclusive"
+    },
+    "cid_095_athena_commando_m_founder": {
+      "name": "Warpaint",
+      "tier": "founder",
+      "reason": "STW Founder's Pack exclusive"
+    },
+    "bid_033_founderfemale": {
+      "name": "Skirmish",
+      "tier": "founder",
+      "reason": "STW Founder's Pack exclusive"
+    },
+    "bid_032_foundermale": {
+      "name": "Pursuit",
+      "tier": "founder",
+      "reason": "STW Founder's Pack exclusive"
+    },
+    "founderglider": {
+      "name": "Founder's Glider",
+      "tier": "founder",
+      "reason": "STW Founder's Pack exclusive"
+    },
+    "founderumbrella": {
+      "name": "Founder's Umbrella",
+      "tier": "founder",
+      "reason": "STW Founder's Pack victory umbrella"
+    },
+    "cid_478_athena_commando_f_worldcup": {
+      "name": "World Warrior",
+      "tier": "event",
+      "reason": "Fortnite World Cup 2019 exclusive"
+    },
+    "wrap_102_worldcup2019": {
+      "name": "World Cup 2019",
+      "tier": "event",
+      "reason": "Fortnite World Cup 2019 wrap"
+    },
+    "cid_547_athena_commando_f_meteorwoman": {
+      "name": "The Paradigm",
+      "tier": "event",
+      "reason": "Season X live event exclusive"
+    },
+    "cid_028_athena_commando_f": {
+      "name": "Renegade Raider",
+      "tier": "s1_paid",
+      "reason": "Season 1 paid Season Shop (Lv 20)"
+    },
+    "cid_017_athena_commando_m": {
+      "name": "Aerial Assault Trooper",
+      "tier": "s1_paid",
+      "reason": "Season 1 paid Season Shop (Lv 15)"
+    },
+    "pickaxe_lockjaw": {
+      "name": "Raider's Revenge",
+      "tier": "s1_paid",
+      "reason": "Season 1 paid Season Shop (Lv 35)"
+    },
+    "glider_id_001": {
+      "name": "Aerial Assault One",
+      "tier": "s1_paid",
+      "reason": "Season 1 paid Season Shop (Lv 5)"
     },
     "cid_035_athena_commando_m_medieval": {
-      "name": "Blue Squire",
-      "tier": "exclusive",
-      "reason": "S2 BP (unobtainable)"
-    },
-    "glider_medieval": {
-      "name": "Royale Dragon",
-      "tier": "exclusive",
-      "reason": "S2 BP (unobtainable)"
-    },
-    "pickaxe_knight": {
-      "name": "Axecalibur",
-      "tier": "exclusive",
-      "reason": "S2 BP (unobtainable)"
-    },
-    "cid_038_athena_commando_f_disco": {
-      "name": "Funk Ops",
-      "tier": "legacy",
-      "reason": "C1 shop, rare returns"
-    },
-    "cid_039_athena_commando_m_disco": {
-      "name": "Mullet Marauder",
-      "tier": "legacy",
-      "reason": "C1 shop, rare returns"
-    },
-    "eid_027_m_athenaf_dance": {
-      "name": "Ride the Pony",
-      "tier": "exclusive",
-      "reason": "S2 BP (unobtainable)"
-    },
-    "eid_005": {
-      "name": "Floss",
-      "tier": "legacy",
-      "reason": "S2 BP, occasional returns"
-    },
-    "eid_006": {
-      "name": "The Worm",
-      "tier": "legacy",
-      "reason": "S2 BP, occasional returns"
-    },
-    "eid_loganpaul": {
-      "name": "Logan Paul Emote",
-      "tier": "exclusive",
-      "reason": "Icon series collab, may not return"
+      "name": "Black Knight",
+      "tier": "og_bp",
+      "reason": "Chapter 1 Season 2 BP Tier 70"
     },
     "bid_004_blackknight": {
-      "name": "Iron Cage",
-      "tier": "exclusive",
-      "reason": "S2 BP Black Knight style"
+      "name": "Black Shield",
+      "tier": "og_bp",
+      "reason": "Chapter 1 Season 2 BP Tier 70"
     },
-    "bid_103_football": {
-      "name": "Football (various)",
+    "cid_039_athena_commando_f_disco": {
+      "name": "Sparkle Specialist",
+      "tier": "og_bp",
+      "reason": "Chapter 1 Season 2 BP Tier 56"
+    },
+    "cid_032_athena_commando_m_medieval": {
+      "name": "Blue Squire",
+      "tier": "og_bp",
+      "reason": "Chapter 1 Season 2 BP Tier 1"
+    },
+    "cid_033_athena_commando_f_medieval": {
+      "name": "Royale Knight",
+      "tier": "og_bp",
+      "reason": "Chapter 1 Season 2 BP Tier 21"
+    },
+    "pickaxe_id_013_teslacoil": {
+      "name": "AC/DC",
+      "tier": "og_bp",
+      "reason": "Chapter 1 Season 2 BP Tier 63"
+    },
+    "eid_floss": {
+      "name": "Floss",
+      "tier": "og_bp",
+      "reason": "Chapter 1 Season 2 BP Tier 49"
+    },
+    "eid_worm": {
+      "name": "The Worm",
+      "tier": "og_bp",
+      "reason": "Chapter 1 Season 2 BP Tier 28"
+    },
+    "eid_ridethepony_athena": {
+      "name": "Ride The Pony",
+      "tier": "og_bp",
+      "reason": "Chapter 1 Season 2 BP / OG Founder"
+    },
+    "cid_084_athena_commando_m_assassin": {
+      "name": "The Reaper",
+      "tier": "og_bp",
+      "reason": "Chapter 1 Season 3 BP Tier 100"
+    },
+    "eid_takethel": {
+      "name": "Take The L",
+      "tier": "og_bp",
+      "reason": "Chapter 1 Season 3 BP Tier 31"
+    },
+    "cid_088_athena_commando_m_spaceblack": {
+      "name": "Dark Voyager",
+      "tier": "og_bp",
+      "reason": "Chapter 1 Season 3 BP Tier 70"
+    },
+    "cid_083_athena_commando_f_tactical": {
+      "name": "Elite Agent",
+      "tier": "og_bp",
+      "reason": "Chapter 1 Season 3 BP Tier 87"
+    },
+    "cid_116_athena_commando_m_carbideblack": {
+      "name": "Omega",
+      "tier": "og_bp",
+      "reason": "Chapter 1 Season 4 BP Tier 100"
+    },
+    "cid_115_athena_commando_m_carbideblue": {
+      "name": "Carbide",
+      "tier": "og_bp",
+      "reason": "Chapter 1 Season 4 BP Tier 1"
+    },
+    "cid_161_athena_commando_m_drift": {
+      "name": "Drift",
+      "tier": "og_bp",
+      "reason": "Chapter 1 Season 5 BP Tier 1"
+    },
+    "cid_165_athena_commando_m_darkviking": {
+      "name": "Ragnarok",
+      "tier": "og_bp",
+      "reason": "Chapter 1 Season 5 BP Tier 100"
+    },
+    "cid_090_athena_commando_m_tactical": {
+      "name": "Rogue Agent",
+      "tier": "starter",
+      "reason": "First Starter Pack (S3)"
+    },
+    "cid_139_athena_commando_m_fighterpilot": {
+      "name": "Wingman",
+      "tier": "starter",
+      "reason": "Season 4 Starter Pack"
+    },
+    "cid_195_athena_commando_f_bling": {
+      "name": "The Ace",
+      "tier": "starter",
+      "reason": "Season 5 Starter Pack"
+    },
+    "cid_253_athena_commando_m_militaryfashion2": {
+      "name": "Summit Striker",
+      "tier": "starter",
+      "reason": "Season 6 Starter Pack"
+    },
+    "eid_fresh": {
+      "name": "Fresh",
       "tier": "rare",
-      "reason": "FIFA/NFL collab, rare returns"
+      "reason": "Longest-absent Item Shop emote"
+    },
+    "cid_703_athena_commando_m_cyclone": {
+      "name": "Travis Scott",
+      "tier": "rare",
+      "reason": "Rare Icon Series (unreturned)"
+    },
+    "cid_761_athena_commando_m_cyclonespace": {
+      "name": "Astro Jack",
+      "tier": "rare",
+      "reason": "Rare Icon Series (unreturned)"
+    },
+    "cid_964_athena_commando_m_historian_869bc": {
+      "name": "Kratos",
+      "tier": "rare",
+      "reason": "Rare Gaming Legends (long vault)"
+    },
+    "cid_030_athena_commando_m_halloween": {
+      "name": "Skull Trooper",
+      "tier": "rare",
+      "reason": "OG Halloween (Purple style for 2017 buyers)"
+    },
+    "cid_029_athena_commando_f_halloween": {
+      "name": "Ghoul Trooper",
+      "tier": "rare",
+      "reason": "OG Halloween (Pink style for 2017 buyers)"
     }
   },
   "banners": {
